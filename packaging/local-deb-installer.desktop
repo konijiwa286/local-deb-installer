@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=DEB Installer
+Name[zh_CN]=DEB 安装器
+Comment=Install a local Debian package
+Comment[zh_CN]=安装本地 DEB 软件包
+Exec=/usr/bin/local-deb-installer %f
+TryExec=/usr/bin/local-deb-installer
+Icon=system-software-install
+Terminal=false
+Categories=System;PackageManager;
+MimeType=application/vnd.debian.binary-package;application/x-deb;
+StartupNotify=true

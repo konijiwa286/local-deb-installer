@@ -1,0 +1,7 @@
+#!/usr/bin/python3
+import sys
+
+sys.path.insert(0, "/usr/lib/local-deb-installer")
+from deb_installer.gui import main
+
+raise SystemExit(main())
